@@ -1,2 +1,3 @@
-# super-recipe-manager-byt0
-Automated issue comment bot repository
+# Super Recipe Manager Byt0
+
+Automated issue comment bot repository.
